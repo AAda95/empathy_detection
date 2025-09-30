@@ -1,0 +1,40 @@
+# Large data files
+*.csv
+*.json
+data/*.csv
+data/*.json
+data/large_files/
+*.pkl
+*.h5
+*.pt
+*.model
+*.zip
+*.tar.gz
+
+# Cache and temp files
+__pycache__/
+*.pyc
+.cache/
+temp/
+
+# Video files and folders
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.m4v
+*.MP4
+*.MOV
+
+# Video folders
+data/Videos/
+Training/Videos/
+Validation/Videos/
+raw/
+
+# Any other video directories
+Videos/
+videos/
